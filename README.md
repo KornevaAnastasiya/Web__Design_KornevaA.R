@@ -5,7 +5,7 @@
 ## Ссылки на проект
 - [Сайт](https://kornevaanastasiya.github.io/Web__Design_KornevaA.R/)
 - [Фигма](https://www.figma.com/design/s6yjkEZxPvufqfb0WPc7IT/WEB-frime?node-id=0-1&t=wlJ9IaSyZ6ouImvN-1)
-- Отчет об ИИ
+- [Отчет об ИИ](https://github.com/KornevaAnastasiya/Web__Design_KornevaA.R/blob/main/AI-REPORT.md)
 ## Страницы сайта
 | Страница | HTML-файл | Технологии |
 | --- | --- | --- |
