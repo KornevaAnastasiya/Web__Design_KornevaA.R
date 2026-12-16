@@ -1,0 +1,415 @@
+/* обнудение всех отступов, чтобы браузеры не использовали свои настройки по умолчанию */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f6f6ed;
+    color: #353535;
+    line-height: 1.5;
+}
+
+h1,h2,h3, .header_logo {
+    font-family: 'Martian Mono', monospace;
+    font-weight: 400;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* говорим что картинка это блок а не большая буква */
+}
+
+.container {
+    width: 100%;
+    max-width: 1360px;       /* ширина сетки из фигмы */
+    margin-inline: auto;     /* выравнивает этот контейнер ровно по центру экрана */
+    padding-inline: 20px;    /* безопасные отступы слева и справа, чтобы на телефонах текст не лип к экрану */
+}
+
+/* Стили для шапки сайта */
+.header {
+    background-color: #f6f6ed;
+    border-bottom: 1px solid #353535;
+}
+
+.header__container {
+    display: flex;
+    flex-wrap: wrap;           /* разрешаем перенос для адаптивности */
+    /* расстояние между лого и меню из фигмы */
+    gap: 120px;                 
+}
+.header_logo {
+    font-family: 'Martian Mono', monospace;
+    font-size: 40px;           
+    font-weight: 400;          /* начертание Regular */
+    line-height: 48px;         /* высота строки*/
+    color: #000000;            
+    
+    /* Размеры контейнера логотипа из Фигмы */
+    width: 225px;
+    height: 48px;
+    display: flex;
+    align-items: center;       /* центрируем текст внутри блока лого */
+    margin-top: 32px;           /* внешний отступ */
+    margin-bottom: 40px;
+}
+
+.header_nav ul {
+    display: flex;
+    flex-wrap: wrap;           /* разрешаем перенос для адаптивности */
+    gap: 40px;                  /* расстояние между словами из фигмы */
+    list-style: none;
+}
+
+.header_link {
+    font-family: 'Inter', sans-serif;
+    font-size: 32px;           
+    font-weight: 400;          /* начертание Regular */
+    line-height: 48px;         /* высота строки*/
+    color: #353535;
+    text-decoration: none;     /* чтобы не было подчеркивания ссылки от браузера*/
+    line-height: 1.2;          /* высота строки */
+    display: inline-block;      /* превращаем а в строчно-блочный элемент чтобы корректно считывались параметры */
+    transition: color 0.3s ease;  /* чтобы при наведении мышкой цвет менялся плавно */ 
+    margin-top: 40px;               /* внешний отступ */
+    margin-bottom: 48px;
+}
+
+.header_link:hover {
+    color: #4b0081;            /* фиолетовый акцент клиники */
+    text-decoration: underline;
+}
+/* Стили для хероблок сайта */
+.heroblock {
+    background-color: #f6f6ed;
+    padding-top: 80px;          /* внутренний отступ */
+    padding-bottom: 80px;      /* внутренний отступ */
+    margin-bottom: 80px;        /* внешний отступ */
+}
+/* флекс-контейнер, управляющий элементами внутри */
+.heroblock__container {
+    display: flex;
+    flex-wrap: wrap;           /* разрешаем картинке или тексту падать на новую строку */
+    justify-content: space-between; /* равномерно распределяет элементы вдоль главной оси контейнера */
+    align-items: center;       /* выравниваем картинку и текст по центру относительно друг друга */
+    gap: 24px;                 /* зазор между картинкой и текстом, чтобы они не слипались */
+}
+
+.heroblock_image{
+    flex: 1 1 500px;        /*1- растяжение, позволяет коробке увелич и заним свободное место, 1- сжатие, позволяет коробке уменьшаться если экран становится маленьким, 500- желаема ширина элемента до его сжатия или растяжения */
+    max-width: 670px;
+}
+
+.heroblock__img {
+    width: 100%;               /* картинка послушно занимает всю ширину своей коробки */
+    height: auto;              /* сохраняет пропорции при изменении ширины */
+    max-height: 392px;         /* ограничиваем высоту по Фигме  */
+    object-fit: cover;         /* предотвращает искажение или растягивание изображения */
+    display: block;
+}
+.heroblock_text {
+    flex: 1 1 450px;           /* эта строчка заставляет текст подстраиваться под любые экраны без поломок */
+    max-width: 630px;          /* ограничиваем максимальную ширину по Фигме */
+    display: flex;              /* элементы встают в аккуратный горизонтальный ряд, только после активации этой команды будут работать те что ниже */
+    flex-direction: column;    /* выстраиваем тексты строго друг под другом */
+    gap: 32px;                 /* точный зазор между заголовком и подзаголовком */
+}
+
+.heroblock_title{
+    font-family: 'Martian Mono', monospace;
+    font-size: 40px;           
+    font-weight: 700;
+    color: #353535;
+    line-height: 1.2;
+}
+
+.heroblock_subtit{
+    font-family: 'Martian Mono', monospace;
+    font-size: 24px;           
+    font-weight: 400;
+    line-height: 1.2;
+    color: #353535; 
+}
+/* Стили для о нас сайта */
+.about{
+    background-color: #9465b7;
+    padding-top: 56px;
+    padding-bottom: 56px;
+}
+
+.about__container{
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.about_title{
+    font-family: 'Martian Mono', monospace;
+    font-size: 28px;           
+    font-weight: 700;
+    color: #f6f6ed; 
+}
+
+.about_content{
+    max-width: 1126px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+    margin-left: 120px;
+}
+
+.about_text{
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;           
+    font-weight: 700;
+    line-height: 44px;
+    color: #f6f6ed;
+}
+/* Стили для преимущества сайта */
+.features {
+    background-color: #f6f6ed;       
+    padding-top: 80px;               
+    padding-bottom: 80px;            
+}
+
+.features__container {
+    display: flex;
+    flex-wrap: wrap;                 /* Разрешаем элементам падать в новые ряды */
+    justify-content: space-between;  /* Равномерно распределяем элементы по ширине */
+    gap: 19px;                       /* Зазор между карточками на маленьких экранах */
+}
+
+.features__item {
+    flex: 1 1 360px;                 
+    max-width: 440px;                
+    display: flex;
+    flex-direction: column;          /* выстраиваем картинку и текст подписи в колонну */
+    align-items: center;             /* центрируем текст ровно под картинкой */
+    gap: 8px;                      /* точное расстояние от нижнего края рамки SVG до букв текста из Фигмы */                 
+}
+
+/* Коробка для SVG-картинки */
+.features__card-box {
+    width: 100%;                     /* занимает всю ширину элемента .features__item */
+    aspect-ratio: 1 / 1;             /* сохраняет идеальные пропорции квадрата при адаптации */
+}
+
+/* Сама SVG иконка со встроенной рамкой */
+.features__icon {
+    width: 100%;                     /* растягивает изображение на 100% ширины */
+    height: 100%;                    /* растягивает изображение на 100% высоты */
+    object-fit: contain;             /* защищает картинку от искажений */
+    display: block;
+}
+
+/* Текстовая подпись под рамкой */
+.features__caption {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;                 
+    font-weight: 500;                
+    color: #353535;                  
+    text-align: center;              
+}
+/* Стили для промо сайта */
+.promo {
+    background-color: #f6f6ed;       
+    padding-top: 0px;               
+    padding-bottom: 0px;            
+}
+
+.promo__container {
+    display: flex;
+    flex-direction: column;                 
+    gap: 56px;                       /* Зазор между карточками на маленьких экранах */
+}
+
+.promo_title{
+    font-family: 'Martian Mono', monospace;
+    font-size: 28px;           
+    font-weight: 700;
+    color: #353535; 
+}
+
+.promo__content {
+    display: flex;
+    flex-wrap: wrap;                 /* Разрешаем карточкам падать вниз на маленьких экранах */
+    justify-content: space-between;  /* Равномерно распределяем их по ширине макета */
+    gap: 19px;                       /* Расстояние между карточками из Фигмы */
+}
+
+.promo__item {
+    flex: 1 1 360px;                 
+    max-width: 440px;                
+    display: flex;
+    flex-direction: column;          /* выстраиваем картинку и текст подписи в колонну */
+    align-items: center;             /* центрируем текст ровно под картинкой */
+    gap: 24px;                      /* точное расстояние от нижнего края картинки до букв текста из Фигмы */                 
+}
+
+.promo__card-box {
+    width: 100%;                     
+    aspect-ratio: 1 / 1;             /* сохраняет идеальные пропорции квадрата при адаптации */
+}
+
+.promo__icon {
+    width: 100%;                     /* картинка плавно масштабируется */
+    height: 100%;
+    object-fit: cover;             
+    display: block;
+}
+
+/* Текстовая подпись под картинкой */
+.promo__caption {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;                 
+    font-weight: 500;                
+    color: #353535;                  
+    line-height: 1.4;             
+}
+/* Стили для сервис сайта */
+.service {
+    background-color: #f6f6ed;       
+    padding-top: 0px;               
+    padding-bottom: 80px;            
+}
+
+.service_container {
+    display: flex;
+    flex-direction: column;                 
+    gap: 56px;                       
+}
+
+.service_title{
+    font-family: 'Martian Mono', monospace;
+    font-size: 28px;           
+    font-weight: 700;
+    color: #353535;
+    margin-top: 80px; 
+}
+
+.service__content {
+    display: flex;
+    flex-wrap: wrap;                 /* Разрешаем карточкам падать вниз на маленьких экранах */
+    justify-content: space-between;  /* Равномерно распределяем их по ширине макета */
+    gap: 10px;                       /* Расстояние между карточками из Фигмы */
+}
+
+.service__item {
+    flex: 1 1 240px;                 
+    max-width: 333px;                
+    display: flex;
+    flex-direction: column;          /* выстраиваем картинку и текст подписи в колонну */
+    align-items: center;             /* центрируем текст ровно под картинкой */
+    gap: 8px;                                       
+}
+
+.service__card-box {
+    width: 100%;
+    max-width: 100%;                 /* Защита, чтобы на маленьких экранах рамка сужалась */
+    aspect-ratio: 333 / 324;          /* заставляет рамки картинок на большом экране держать идеальный размер */
+}
+
+.service__icon {
+    width: 100%;                     /* картинка плавно масштабируется */
+    height: 100%;
+    object-fit: contain;             
+    display: block;
+}
+
+/* Текстовая подпись под картинкой */
+.service__caption {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;                 
+    font-weight: 500;                
+    color: #353535;                  
+    line-height: 1.4; 
+    text-align: center;            
+}
+/* Стили для контакты сайта */
+.contacts{
+    background-color: #9465b7;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    margin-bottom: 80px;
+}
+
+.contacts_container{
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.contacts_title{
+    font-family: 'Martian Mono', monospace;
+    font-size: 28px;           
+    font-weight: 700;
+    color: #f6f6ed; 
+}
+
+.contacts_content{
+    max-width: 1126px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-left: 120px;
+}
+
+.contacts_text{
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;           
+    font-weight: 500;
+    line-height: 1.4;
+    color: #f6f6ed;
+}
+/* Стили для футер сайта */
+.footer {
+    background-color: #4b0081;       
+    padding-top: 40px;               /* Отступы внутри подвала */
+    padding-bottom: 24px;
+}
+
+.footer__container {
+    display: flex;
+    flex-direction: column;          
+    align-items: center;             /* Центрируем элементы по горизонтали */
+    gap: 56px;                       /* Расстояние между иконками и строкой копирайта */
+}
+
+/* Коробка, где иконки стоят в один ряд */
+.footer__socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;                       /* Расстояние между самими иконками ВК и Телеграм */
+}
+
+/* Сами ссылки-иконки */
+.footer__social-link {
+    display: inline-block;          /* превращает в строчно-блочный элемент */
+    transition: transform 0.3s ease, opacity 0.3s ease; /* настройка плавной анимации */
+}
+
+/* при наведении мышки иконка чуть приподнимется */
+.footer__social-link:hover {
+    transform: translateY(-3px);
+    opacity: 0.8;
+}
+
+.footer__icon {
+    width: 100px;                     
+    height: auto;
+    display: block;
+}
+
+/* Текст копирайта */
+.footer__copyright {
+    font-family: 'Martian Mono', monospace; 
+    font-size: 20px;                 
+    font-weight: 400;
+    color: #f6f6ed;                  
+    text-align: center;
+}

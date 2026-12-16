@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зуб даю! - Наши специалисты!</title>
+    <link rel="stylesheet" href="css/doctors.css">
+
+    <!-- ссылки для шрифтов -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;700&family=Martian+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 1)header -->
+    <header class="header">
+        <div class="container header__container">
+
+            <span class="header_logo">Зуб Даю!</span>
+
+            <nav class="header_nav">
+                <ul>
+                    <li><a href="index.html" class="header_link">Главная</a></li>
+                    <li><a href="#" class="header_link">Специалисты</a></li>
+                    <li><a href="#" class="header_link">Услуги</a></li>
+                    <li><a href="#" class="header_link">Маршрут</a></li>
+                    <li><a href="zapis.html" class="header_link">Запись</a></li>
+                </ul>    
+            </nav>
+        </div><!-- пустая коробка в которую положили лого и меню а потом в ксс сказали что с этим делать -->
+    </header>
+
+    <main class="main">
+        <section class="doctors">
+            <div class="container">
+                <h1 class="doctors_title">Наши специалисты</h1>
+                
+                <!-- Сетка специалистов (Grid 1) -->
+                 <div class="doctors__grid">
+                    
+                    <!-- Карточка 1 -->
+                    <article class="doctor-card">
+                        <div class="doctor-card__photo">
+                            <img src="img/house.png" alt="Грегори Хаус">
+                        </div>
+                        <div class="doctor-card__info">
+                            <h2 class="doctor-card__name">Грегори Хаус</h2>
+                            <p class="doctor-card__role">Стоматолог-терапевт</p>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 2 -->
+                    <article class="doctor-card">
+                        <div class="doctor-card__photo">
+                            <img src="img/bragin.png" alt="Брагин Олег Михайлович">
+                        </div>
+                        <div class="doctor-card__info">
+                            <h2 class="doctor-card__name">Брагин Олег Михайлович</h2>
+                            <p class="doctor-card__role">Стоматолог-терапевт</p>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 3 -->
+                    <article class="doctor-card">
+                        <div class="doctor-card__photo">
+                            <img src="img/remi.png" alt="Реми Хедли">
+                        </div>
+                        <div class="doctor-card__info">
+                            <h2 class="doctor-card__name">Реми Хедли</h2>
+                            <p class="doctor-card__role">Стоматолог-гигиенист</p>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 4 -->
+                    <article class="doctor-card">
+                        <div class="doctor-card__photo">
+                            <img src="img/bykov.png" alt="Быков Андрей Евгеньевич">
+                        </div>
+                        <div class="doctor-card__info">
+                            <h2 class="doctor-card__name">Быков Андрей Евгеньевич</h2>
+                            <p class="doctor-card__role">Стоматолог-имплантолог</p>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 5 -->
+                    <article class="doctor-card">
+                        <div class="doctor-card__photo">
+                            <img src="img/kypitman.png" alt="Купитман Иван Натанович">
+                        </div>
+                        <div class="doctor-card__info">
+                            <h2 class="doctor-card__name">Купитман Иван Натанович</h2>
+                            <p class="doctor-card__role">Стоматолог-хирург</p>
+                        </div>
+                    </article>
+                 </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+    <div class="container footer__container">
+        <div class="footer__socials">
+            <!-- иконка ВК -->
+            <a href="https://vk.com" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Наша группа ВКонтакте">
+                <img src="img/вк.svg" alt="ВКонтакте">
+            </a>
+
+            <!-- иконка ТГ -->
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Наш канал в Telegram">
+                <img src="img/тг.svg" alt="Telegram">
+            </a>
+        </div>
+
+        <p class="footer__copyright">&copy;Design by Korneva Anastasiya</p>
+    </div>
+</footer>
+</body>
+</html>

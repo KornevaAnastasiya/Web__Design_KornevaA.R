@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 325 320">
+  <!-- Generator: Adobe Illustrator 29.0.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 186)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke-width: 7px;
+      }
+
+      .st0, .st1 {
+        fill: #9465b7;
+        stroke: #9465b7;
+        stroke-miterlimit: 10;
+      }
+
+      .st2 {
+        display: none;
+      }
+
+      .st1 {
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <g id="_Слой_2" data-name="Слой_2" class="st2">
+    <path class="st0" d="M65.5,104.5h24.71s25.29,60,36.29,64,16.15,0,16.15,0c0,0,2.85,1,2.85-21s.6-33-6.7-43h30.22v46.71s-.52,7.29,6.48,10.29,20-8,20-8c0,0,28.27-44,28.63-49h23.73s-20.37,35-28.37,48c-3,8-6,12,5,23s28,28,28,35h-23.92s-31.08-32-39.08-34-13-4-17,2-2.88,32-2.88,32c0,0-19.12,3-31.12-4s-32.93-22.85-47.7-46.5-25.3-55.5-25.3-55.5Z"/>
+  </g>
+  <g id="_Слой_3" data-name="Слой_3">
+    <path class="st1" d="M86.5,157.5l139-57-14,118s-63-30-63-35,49-49,47-51c-2.12-2.12-57,33-66,39s-43-14-43-14Z"/>
+  </g>
+</svg>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зуб даю! - Стоматологическая клиника</title>
+    <link rel="stylesheet" href="css/style2.css">
+
+    <!-- ссылки для шрифтов -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;700&family=Martian+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 1)header -->
+    <header class="header">
+        <div class="container header__container">
+
+            <span class="header_logo">Зуб Даю!</span>
+
+            <nav class="header_nav">
+                <ul>
+                    <li><a href="#" class="header_link">Главная</a></li>
+                    <li><a href="doctors.html" class="header_link">Специалисты</a></li>
+                    <li><a href="#" class="header_link">Услуги</a></li>
+                    <li><a href="#" class="header_link">Маршрут</a></li>
+                    <li><a href="zapis.html" class="header_link">Запись</a></li>
+                </ul>    
+            </nav>
+        </div><!-- пустая коробка в которую положили лого и меню а потом в ксс сказали что с этим делать -->
+    </header>
+
+    <main>
+        <!-- 2)heroblock-->
+        <section class="heroblock"><!-- класс здесь задает настройки для всего этажа цвет фона и отступы -->
+            <div class="container heroblock__container"><!-- класс здесь отвечает за выравнивание контента внутри этажа -->
+                <div class="heroblock_image">
+                    <img src="img/stomat.png" alt="Здание стоматологии" class="heroblock_img">
+                </div>
+
+                <div class="heroblock_text">
+                    <h1 class="heroblock_title">«Мы слов на ветер не бросаем. Зуб даем!»</h1>
+                    <p class="heroblock_subtit">Дарим красивую улыбку с 2006</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3)all about us-->
+        <section class="about"><!-- персональные именно для этой коробки -->
+            <div class="container about__container"><!-- общие правила по ширине и центрированию и личные -->
+                <h2 hidden>Информация о клинике</h2>
+                <h3 class="about_title">О нас</h3>
+
+                <div class="about_content">
+                    <p class="about_text">Стоматологическая клиника «Зуб даю!» — это команда профессионалов, которая дарит красивые и здоровые улыбки с 2006 года. За 20 лет работы мы заслужили доверие тысяч пациентов, благодаря честному подходу и безупречному качеству лечения.</p>
+                    <p class="about_text">Наш главный девиз: «Мы слов на ветер не бросаем. Зуб даем!»</p>
+                    <p class="about_text">Для нас это не просто яркая фраза, а основа нашей философии. Мы несем полную ответственность за результат каждого лечения, используем передовые технологии и гарантируем абсолютный комфорт на всех этапах — от простой чистки до сложной имплантации.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4)features-->
+        <div class="features">
+
+            <div class="container features__container">
+                
+                <!-- Карточка 1 -->
+                <div class="features__item">
+                    <div class="features__card-box">
+                        <img src="img/опыт.svg" alt="20 лет опыта" class="features__icon">
+                    </div>
+                    <p class="features__caption">20 лет опыта</p>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="features__item">
+                    <div class="features__card-box">
+                        <img src="img/обор.svg" alt="20 лет опыта" class="features__icon">
+                    </div>
+                    <p class="features__caption">Современное оборудование</p>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="features__item">
+                    <div class="features__card-box">
+                        <img src="img/гарантия.svg" alt="20 лет опыта" class="features__icon">
+                    </div>
+                    <p class="features__caption">Гарантия</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5)promo-->
+        <section class="promo">
+            <div class="container promo__container">
+
+                <h3 class="promo_title">Акции</h3>
+
+                <div class="promo__content">
+                    <!-- Карточка 1 -->
+                    <div class="promo__item">
+                        <div class="promo__card-box">
+                            <img src="img/brecet.png" alt="Акция для пациентов с брекет системой 50%" class="promo__icon">
+                        </div>
+                        <p class="promo__caption">Акция для пациентов с брекет системой 50%</p>
+                    </div>
+
+                    <!-- Карточка 2 -->
+                    <div class="promo__item">
+                        <div class="promo__card-box">
+                            <img src="img/present.png" alt="Акция на день рождения Отбеливание и лечение со скидкой 30%" class="promo__icon">
+                        </div>
+                        <p class="promo__caption">Акция на день рождения Отбеливание и лечение со скидкой 30%</p>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="promo__item">
+                        <div class="promo__card-box">
+                            <img src="img/smile.png" alt="Скидка на первое посещение 10%" class="promo__icon">
+                        </div>
+                        <p class="promo__caption">Скидка на первое посещение 10%</p>
+                    </div>
+                </div>   
+            </div>
+        </section>
+
+        <!-- 6)service-->
+        <section class="service">
+            <div class="container service_container">
+
+                <h3 class="service_title">Наш сервис и доступность</h3>
+
+                <div class="service__content">
+                    <!-- Карточка 1 -->
+                    <div class="service__item">
+                        <div class="service__card-box">
+                            <img src="img/парковка.svg" alt="Собственная парковка" class="service__icon">
+                        </div>
+                        <p class="service__caption">Собственная парковка</p>
+                    </div>
+
+                    <!-- Карточка 2 -->
+                    <div class="service__item">
+                        <div class="service__card-box">
+                            <img src="img/инвалиды.svg" alt="Инвалиды" class="service__icon">
+                        </div>
+                        <p class="service__caption">Помощь людям с ограниченными возможностями</p>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="service__item">
+                        <div class="service__card-box">
+                            <img src="img/вайфай.svg" alt="Бесплатный вай-фай" class="service__icon">
+                        </div>
+                        <p class="service__caption">Бесплатный вай-фай</p>
+                    </div>
+
+                    <!-- Карточка 4 -->
+                    <div class="service__item">
+                        <div class="service__card-box">
+                            <img src="img/процент.svg" alt="Предоставляется рассрочка" class="service__icon">
+                        </div>
+                        <p class="service__caption">Предоставляется рассрочка</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7)contacts-->
+        <section class="contacts">
+            <div class="container contacts_container">
+                <h3 class="contacts_title">Контакты:</h3>
+
+                <div class="contacts_content">
+                    <p class="contacts_text">Контактный телефон: 8 800 555-35-35</p>
+                    <p class="contacts_text">Электронная почта:  info@zubdayu-spb.ru</p>
+                    <p class="contacts_text">Адрес: г. Санкт-Петербург, Приморский район, ул. Ильюшина, д.14, корпус 2</p>
+                    <p class="contacts_text">Режим работы: Пн-Пт с 9:00 до 21:00, Сб-Вс с 10:00 до 20:00</p>
+                </div>
+            </div>
+        </section>
+    </main> 
+    <footer class="footer">
+        <div class="container footer__container">
+
+            <!-- Блок с иконками соцсетей -->
+            <div class="footer__socials">
+                
+                <a href="https://vk.com" target="_blank" class="footer__social-link">
+                    <img src="img/вк.svg" alt="Мы во ВКонтакте" class="footer__icon">
+                </a>
+                
+                <a href="https://t.me" target="_blank" class="footer__social-link">
+                    <img src="img/тг.svg" alt="Наш Telegram канал" class="footer__icon">
+                </a>
+            </div>
+            <!-- Строка копирайта -->
+            <p class="footer__copyright">&copy;Design by Korneva Anastasiya</p>
+        </div>
+    </footer>  
+
+</body>
+</html>
